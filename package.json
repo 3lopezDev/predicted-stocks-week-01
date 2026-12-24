@@ -1,0 +1,16 @@
+{
+  "name": "atlas-session-momentum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Risk-budgeted live US equities strategy for predicted.gg",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "simulate": "node tools/simulate.mjs",
+    "live": "node live/bot.mjs"
+  },
+  "license": "MIT"
+}

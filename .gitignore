@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+*.log
+runtime/
+coverage/
+.tmp/
+.DS_Store
+
+# Local copy of the official competition kit; the submitted repository ships only the entry.
+/cli/
+/harness/
+/starter/
+/competition.yaml
+/kit.json
+/RULES.txt
