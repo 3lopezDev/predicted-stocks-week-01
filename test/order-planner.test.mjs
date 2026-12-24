@@ -42,7 +42,8 @@ test('bootstrap alternates sides at a stable quantity', () => {
 test('marketable limits cross the estimated touch', () => {
   assert.ok(marketableLimit(100, 'buy') > 100);
   assert.ok(marketableLimit(100, 'sell') < 100);
-  assert.equal(marketableLimit(100, 'buy'), 100.08);
+  assert.equal(marketableLimit(100, 'buy'), 100.5);
+  assert.equal(marketableLimit(100, 'sell'), 99.5);
 });
 
 test('risk controller halts on daily-loss and drawdown limits', () => {

@@ -149,7 +149,7 @@ async function cycle() {
   for (const symbol of symbols) {
     try {
       const quote = await fetchLiveQuote(symbol);
-      if (isFreshQuote(quote)) quotes[symbol] = quote;
+      if (isFreshQuote(quote, 1_200_000)) quotes[symbol] = quote;
     } catch (error) {
       log('quote_failed', { symbol, message: error.message });
     }

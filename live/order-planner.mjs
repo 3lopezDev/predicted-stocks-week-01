@@ -54,7 +54,9 @@ export function bootstrapAdjustment({ phase, quantity, price, minimumNotional = 
   };
 }
 
+// A public quote can be a few minutes old. The venue still fills at the touch,
+// so a wide protective limit buys fill certainty without paying the limit price.
 export function marketableLimit(price, side) {
-  const offset = side === 'buy' ? 0.0008 : -0.0006;
+  const offset = side === 'buy' ? 0.005 : -0.005;
   return Number((price * (1 + offset)).toFixed(2));
 }
