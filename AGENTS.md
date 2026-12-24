@@ -1,4 +1,4 @@
-# AGENT.md — Atlas Session Momentum
+# AGENTS.md — Atlas Session Momentum
 
 This repository implements the `predicted-stocks-week-01` entry.
 
